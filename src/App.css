@@ -1,0 +1,34 @@
+.app {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	font-family: 'Montserrat', sans-serif;
+	background-color: rgb(32, 36, 52);  
+}
+
+.header {
+	background-color: rgb(89, 89, 89);
+	color: white;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 3rem;
+	height: 20vh;
+	font-size: 1.4rem;
+	padding: 1rem;  
+}
+
+.title {
+  font-size: 2rem;
+}
+
+.scores {
+  display: flex;
+  gap: 3rem;
+}
+
+.scores > h2 {
+  width: 10rem;
+}
+
