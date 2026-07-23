@@ -32,3 +32,47 @@
   width: 10rem;
 }
 
+.cards {
+	display: grid;
+	flex: 1;
+	grid-template: 1fr 1fr 1fr / 1fr 1fr 1fr 1fr;
+	gap: 10px;
+	align-self: center;
+	padding: 2rem;
+}
+
+.card {
+	height: 150px;
+	width: 150px;
+	border: 3px solid black;
+	border-radius: 6px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	background-color: white;
+}
+
+.card:hover {
+	font-weight: bold;
+}
+
+.gameWon {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	justify-content: center;
+	align-items: center;
+	flex: 1;
+	color: white;
+	font-size: 3rem;
+}
+
+.restartButton {
+	height: 4rem;
+	width: 12rem;
+	border-radius: 12px;
+	font-size: 2rem;
+	cursor: pointer;
+}
