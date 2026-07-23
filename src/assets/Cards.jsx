@@ -1,4 +1,4 @@
-import styles from '../App.css';
+import styles from '../App.module.css';
 
 function Cards({ handleClick, cards }) {
     const list = cards.map((card) => {

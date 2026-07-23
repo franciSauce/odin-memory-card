@@ -3,7 +3,7 @@ import Cards from './assets/Cards';
 import Header from './assets/Header';
 import GameWon from './assets/GameWon';
 import fetchPokemon from './Pokemon';
-import styles from './App.css';
+import styles from './App.module.css';
 
 function App() {
   const [cards, setCards] = useState([]);
